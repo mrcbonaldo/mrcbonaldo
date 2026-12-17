@@ -13,7 +13,7 @@ Fundador da Bonistech Soluções Digitais · São Paulo, Brasil
 
 Tenho mais de 9 anos de experiência com .NET/C#. Atuei como desenvolvedor sênior em empresa de software e depois fundei a Bonistech, onde construo produtos próprios e projetos para clientes, do back-end ao front-end e à infraestrutura.
 
-Trabalho com **desenvolvimento orientado a especificação (SDD)**: OpenAPI, AsyncAPI e ADRs como fonte da verdade, com IA (Claude Code) acelerando a entrega sem abrir mão do controle de qualidade. Aplico Clean Architecture e DDD na medida certa: só crio abstração quando ela se paga.
+Trabalho com **desenvolvimento orientado a especificação (SDD)**: OpenAPI, AsyncAPI e ADRs como fonte da verdade, com IA (Claude Code) acelerando a entrega sem abrir mão do controle de qualidade.
 
 ## Stack
 
