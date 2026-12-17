@@ -53,7 +53,7 @@ A maior parte do meu código é privada (produtos próprios e clientes).
 ## Repositórios públicos
 
 - [**bonis-spec-driven**](https://github.com/mrcbonaldo/bonis-spec-driven): skill de SDD customizado, com profundidade de validação ajustada ao risco de cada funcionalidade.
-- [**aula-clubena**](https://github.com/mrcbonaldo/aula-clubena): material da aula ao vivo sobre como criar um CRM de leads com IA.
+- [**aula-clubena**](https://github.com/mrcbonaldo/aula-clubena): material da aula ao vivo de 1:30h hora para leigos sobre como criar um CRM de leads com IA.
 
 ## Como trabalho
 
